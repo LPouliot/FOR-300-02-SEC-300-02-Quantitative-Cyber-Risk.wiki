@@ -147,4 +147,51 @@ Hazards you can use if you can’t think of any:
 * Playing Football
 
 
+***
+
+# Part 3:
+
+With the diagram you made, answer the following questions:
+
+## Do you understand what can go wrong?
+
+Answering this question requires you to really understand your risks. A risk is the probability of an occurrence that adversely affects the realization of the organization’s business objectives, or causes serious damage to the environment or leads to hurting people.
+
+## Do you know what your systems are to prevent this from happening?
+
+What preventative and corrective measures do you have in place to prevent incidents from happening? Who is responsible? Which barriers or controls are more critical than others? Are you prepared for a situation when you have lost control over a critical process?
+
+This question is about the implementation of your barriers and controls. It is a combination of utilizing applicable compliance frameworks and assessing your process in a barrier based manner, using the bowtie methodology.
+
+## Do you have information to assure they are working effectively?
+
+Are you monitoring and measuring how well your control measures are performing? Are you using all available data to understand the availability and effectiveness of your critical barriers and controls? How well are your verification activities, such as oversight, audits and inspections carried out? Have you analyzed your incidents and what is the status of your improvement actions?
+
+
+This question is about the performance of your barriers and controls.
+
+https://www.wolterskluwer.com/en/solutions/enablon/bowtie/challenges/understand-your-risks/3-basic-process-safety-questions
+
+*** 
+
+# Resources
+
+https://docs.google.com/document/d/1NLGnC4bCmruzxJAB1XJxxGgop3WctuGt1_4CS_rFl2Q/edit
+
+https://www.youtube.com/watch?v=VsKgSDbHP3A&ab_channel=Risktec
+
+https://www.wolterskluwer.com/en/solutions/enablon/bowtie/expert-insights/barrier-based-risk-management-knowledge-base/the-bowtie-method
+
+https://www.wolterskluwer.com/en/solutions/enablon/bowtie/bowtiexp?compositeLink=%7B5BFF8E61-0DE9-493A-ABB3-84B34D526525%7D
+
+https://pisquare.osisoft.com/s/Blog-Detail/a8r1I000000Gv7KQAS/bow-tie-for-cyber-security-0x01-how-to-tie-a-cyber-bow-tie
+
+https://www.wolterskluwer.com/en/solutions/enablon/bowtie/expert-insights/barrier-based-risk-management-knowledge-base
+
+https://www.wolterskluwer.com/en/solutions/enablon/bowtie/expert-insights/barrier-based-risk-management-knowledge-base/risk-assessment
+
+https://www.wolterskluwer.com/en/solutions/enablon/bowtie/expert-insights/barrier-based-risk-management-knowledge-base/the-bowtie-method
+
+https://www.wolterskluwer.com/en/solutions/enablon/bowtie/bowtiexp?compositeLink=%7B5BFF8E61-0DE9-493A-ABB3-84B34D526525%7D
+
 
