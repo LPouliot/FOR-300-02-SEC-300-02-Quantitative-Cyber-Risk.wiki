@@ -160,15 +160,21 @@ With the diagram you made, answer the following questions:
 
 Answering this question requires you to really understand your risks. A risk is the probability of an occurrence that adversely affects the realization of the organization’s business objectives, or causes serious damage to the environment or leads to hurting people.
 
+* `This question is the first part of designing the management system. That being for safety, quality, operational excellence, or more. Making a diagram makes it a lot easier to understand what can go wrong. Using the Of course, it is not foolproof, but it also helps generate even more ideas of what could go wrong and how it can be prevented. Collaborating as a team would also make this far greater, as more minds mean more ideas.` 
+
 ## Do you know what your systems are to prevent this from happening?
 
 What preventative and corrective measures do you have in place to prevent incidents from happening? Who is responsible? Which barriers or controls are more critical than others? Are you prepared for a situation when you have lost control over a critical process?
 
 This question is about the implementation of your barriers and controls. It is a combination of utilizing applicable compliance frameworks and assessing your process in a barrier based manner, using the bowtie methodology.
 
+
+
 ## Do you have information to assure they are working effectively?
 
 Are you monitoring and measuring how well your control measures are performing? Are you using all available data to understand the availability and effectiveness of your critical barriers and controls? How well are your verification activities, such as oversight, audits and inspections carried out? Have you analyzed your incidents and what is the status of your improvement actions?
+
+
 
 
 This question is about the performance of your barriers and controls.
