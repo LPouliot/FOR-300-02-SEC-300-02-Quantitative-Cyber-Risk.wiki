@@ -133,6 +133,18 @@ As shown in the screenshot below, you can add barriers to your escalation factor
 <img width="1149" height="956" alt="image" src="https://github.com/user-attachments/assets/82771daf-b778-4cd8-8031-88546896c8e1" />
 
 
+***
+
+# Part 2:
+
+Using what you know now, create your own diagram using a scenario of your choice. Have at least 3 threats, 3 consequences, 1 barrier for each, and 3 escalation factors with barriers of their own. Use the Hazards below if you are struggling to find one yourself.
+
+Hazards you can use if you can’t think of any:
+* Working at a high height
+* Driving a Vehicle
+* Lifting Operations (like a forklift)
+* Riding a Bike
+* Playing Football
 
 
 
