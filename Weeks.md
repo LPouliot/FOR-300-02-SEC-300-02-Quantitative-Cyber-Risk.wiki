@@ -10,7 +10,8 @@ This module will cover the basics of risk modeling, why its important, and start
 [Labs](
 
 Readings
-* Ch 1 in How to measure anything in Cyber Security
+> 
+> Ch 1 in How to measure anything in Cyber Security
 
 
 ***
