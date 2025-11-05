@@ -160,22 +160,22 @@ With the diagram you made, answer the following questions:
 
 Answering this question requires you to really understand your risks. A risk is the probability of an occurrence that adversely affects the realization of the organization’s business objectives, or causes serious damage to the environment or leads to hurting people.
 
-* `This question is the first part of designing the management system. That being for safety, quality, operational excellence, or more. Making a diagram makes it a lot easier to understand what can go wrong. Using the Of course, it is not foolproof, but it also helps generate even more ideas of what could go wrong and how it can be prevented. Collaborating as a team would also make this far greater, as more minds mean more ideas.` 
+* `This question is the first part of designing the management system. That being for safety, quality, operational excellence, or more, making a diagram makes it a lot easier to understand what can go wrong. Thinking of the threats and consequences is vital when realizing what can go wrong. Of course, it is not foolproof, but it also helps generate even more ideas of what could go wrong and how it can be prevented. Collaborating as a team would also make this far greater, as more minds mean more ideas.` 
 
 ## Do you know what your systems are to prevent this from happening?
 
 What preventative and corrective measures do you have in place to prevent incidents from happening? Who is responsible? Which barriers or controls are more critical than others? Are you prepared for a situation when you have lost control over a critical process?
 
-This question is about the implementation of your barriers and controls. It is a combination of utilizing applicable compliance frameworks and assessing your process in a barrier based manner, using the bowtie methodology.
+This question is about the implementation of your barriers and controls. It is a combination of utilizing applicable compliance frameworks and assessing your process in a barrier-based manner, using the bowtie methodology.
 
-
+* `From the chart, reviewing possible barriers for these threats and consequences, and also for any arising escalation factors, helps with understanding the preventative and corrective measures taken to prevent incidents from happening. Again, working individually instead of collaborating minimizes the number of factors that could be included. Also, having a limited amount of time can lessen the number of possibilities written down.`
 
 ## Do you have information to assure they are working effectively?
 
-Are you monitoring and measuring how well your control measures are performing? Are you using all available data to understand the availability and effectiveness of your critical barriers and controls? How well are your verification activities, such as oversight, audits and inspections carried out? Have you analyzed your incidents and what is the status of your improvement actions?
+Are you monitoring and measuring how well your control measures are performing? Are you using all available data to understand the availability and effectiveness of your critical barriers and controls? How well are your verification activities, such as oversight, audits, and inspections, carried out? Have you analyzed your incidents, and what is the status of your improvement actions?
 
 
-
+* `As for this exercise, there weren't many or any barriers that described monitoring or measuring options. The examples didn't copy the structure of a business, and any very specific systems they could have in place for maintenance or training as barriers. For this section, it would be very weak. Another project that can mimic the layout of a business or operation could delve more into how well the control measures are performing, along with oversight, audits, and inspections.`
 
 This question is about the performance of your barriers and controls.
 
