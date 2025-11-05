@@ -130,6 +130,7 @@ Add escalation factors for the barriers with potential to fail. Do this for as m
 As shown in the screenshot below, you can add barriers to your escalation factors. Provide barriers to all escalation factors for this deliverable.
 
 
+<img width="1149" height="956" alt="image" src="https://github.com/user-attachments/assets/82771daf-b778-4cd8-8031-88546896c8e1" />
 
 
 
