@@ -12,7 +12,7 @@
 > PUBLISHER: Butterworth-Heinemann, 2014
 
 
-### TITLE: How to Measure Anything in Cybersecurity Risk
+### How to Measure Anything in Cybersecurity Risk
 > AUTHOR: Douglas W. Hubbard, Richard Seiersen, Daniel E., Geer Jr., Stuart McClure
 >
 > PUBLISHER: Wiley, 2017
