@@ -147,6 +147,9 @@ Hazards you can use if you can’t think of any:
 * Playing Football
 
 
+<img width="1133" height="951" alt="image" src="https://github.com/user-attachments/assets/41766f76-d14a-42fc-aaad-136155154929" />
+
+
 ***
 
 # Part 3:
