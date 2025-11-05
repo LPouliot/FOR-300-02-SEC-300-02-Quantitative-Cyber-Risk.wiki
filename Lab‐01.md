@@ -114,7 +114,7 @@ As shown in the screenshot below, you can add barriers to your escalation factor
 
 # `Deliverables`
 
-```
+
 Fill out the hazard box like shown above.
 
 Fill out the Top Event as shown above.
@@ -128,7 +128,7 @@ Add barriers to each of your Threats and Consequences. You should aim to have at
 Add escalation factors for the barriers with potential to fail. Do this for as many of your barriers as you can, at minimum provide 4.
 
 As shown in the screenshot below, you can add barriers to your escalation factors. Provide barriers to all escalation factors for this deliverable.
-```
+
 
 
 
