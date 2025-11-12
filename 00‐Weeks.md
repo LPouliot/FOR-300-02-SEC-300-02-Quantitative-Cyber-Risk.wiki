@@ -5,9 +5,9 @@
 
 This module will cover the basics of risk modeling, why its important, and start the class off with the first method of analyzing risk - Catastrophe Modeling
 
-[Lectures](https://github.com/LPouliot/FOR-300-02-SEC-300-02-Quantitative-Cyber-Risk/wiki/Lecture%E2%80%9001)
+[Lecture](https://github.com/LPouliot/FOR-300-02-SEC-300-02-Quantitative-Cyber-Risk/wiki/Lecture%E2%80%9001)
 
-[Labs](https://github.com/LPouliot/FOR-300-02-SEC-300-02-Quantitative-Cyber-Risk/wiki/Lab%E2%80%9001)
+[Lab](https://github.com/LPouliot/FOR-300-02-SEC-300-02-Quantitative-Cyber-Risk/wiki/Lab%E2%80%9001)
 
 Readings
 > 
@@ -36,9 +36,9 @@ In this module students will get an in-depth introduction to the FAIR model. By 
 > Etc.
 
 
-[Lectures](
+[Lecture](https://github.com/LPouliot/FOR-300-02-SEC-300-02-Quantitative-Cyber-Risk/wiki/Lecture%E2%80%9002)
 
-[Labs](
+[Lab](
 
 Readings
 > 
