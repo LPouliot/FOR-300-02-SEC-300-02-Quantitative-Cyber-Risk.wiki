@@ -2,9 +2,11 @@
 
 ## What is FAIR?
 
-* Factor Analysis of Information Risk
+* _Factor Analysis of Information Risk_ - what it means 
 * A model for understanding, analyzing, and quantifying risk
 * Enterprise-level scalable model
+
+How often does it happen, and how bad is it when it does happen 
 
 <img width="1030" height="590" alt="image" src="https://github.com/user-attachments/assets/10a53cd5-929d-4e05-addd-ed226be28a76" />
 
@@ -52,7 +54,6 @@ Another example - The Weather
 * 63% chance it will rain at some point during the week
 * Not great, but still better with a small time frame
 
-
 Timeframes are important - on a long enough timeline, the chance of something happening approaches 100%
 
 ## Forecasts vs predictions
@@ -71,6 +72,8 @@ Clean your vocabulary and understand that risk analysis is a representation of r
 2 ends of a continuum
 
 The Traffic Light Problem
+
+
 
 Risk Analysis
 * Both subjective and objective
