@@ -38,7 +38,7 @@ In this module students will get an in-depth introduction to the FAIR model. By 
 
 [Lecture](https://github.com/LPouliot/FOR-300-02-SEC-300-02-Quantitative-Cyber-Risk/wiki/Lecture%E2%80%9002)
 
-[Lab](
+[Lab](https://github.com/LPouliot/FOR-300-02-SEC-300-02-Quantitative-Cyber-Risk/wiki/Lab%E2%80%9002)
 
 Readings
 > 
