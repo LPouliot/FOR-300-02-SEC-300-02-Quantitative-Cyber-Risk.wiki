@@ -47,8 +47,21 @@ Readings
 
 
 ***
-## Week 13: 
+## Week 13: Measurement, Risk Matricies, FAIR Terminology, and Profiling
 
+In this module students will be introduced with some of the most important aspects of FAIR terminology, exploring topics and classifications that are frequently discussed in real-world applications. Students will also be able to practice determining whether or not events are truly FAIR-defined threats, create their own Threat Profiles, and begin building their own Threat Agent Libraries
+
+[Lecture](
+
+[Lecture-2](
+
+[Nominal, Ordinal, Interval and Ratio Data](https://microbenotes.com/nominal-ordinal-interval-and-ratio-data/)
+
+[Lab](
+
+Readings
+> 
+> Measuring and Managing Information Risk - Chapter 4
 
 ***
 ## Week 14: 
