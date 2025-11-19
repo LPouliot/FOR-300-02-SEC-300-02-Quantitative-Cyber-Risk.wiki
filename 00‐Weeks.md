@@ -57,7 +57,7 @@ In this module students will be introduced with some of the most important aspec
 
 [Nominal, Ordinal, Interval and Ratio Data](https://microbenotes.com/nominal-ordinal-interval-and-ratio-data/)
 
-[Lab](
+[Lab](https://github.com/LPouliot/FOR-300-02-SEC-300-02-Quantitative-Cyber-Risk/wiki/Lab%E2%80%9003)
 
 Readings
 > 
