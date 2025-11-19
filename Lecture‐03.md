@@ -23,7 +23,7 @@ _Methods of measurement:_
 
 # What is Measurement?
 
-### A quantitatively expressed reduction of uncertainty based on one or more observations
+### `A quantitatively expressed reduction of uncertainty based on one or more observations`
 
 
 ## Types of Measurement
@@ -43,7 +43,7 @@ Ratio
 
 # Bayesian Measurement
 
-### New information can update prior probabilities
+### `New information can update prior probabilities`
 
 ## Object of Measurement
 
