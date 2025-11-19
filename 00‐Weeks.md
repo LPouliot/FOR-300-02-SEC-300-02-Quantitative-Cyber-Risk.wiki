@@ -51,7 +51,7 @@ Readings
 
 In this module students will be introduced with some of the most important aspects of FAIR terminology, exploring topics and classifications that are frequently discussed in real-world applications. Students will also be able to practice determining whether or not events are truly FAIR-defined threats, create their own Threat Profiles, and begin building their own Threat Agent Libraries
 
-[Lecture](
+[Lecture](https://github.com/LPouliot/FOR-300-02-SEC-300-02-Quantitative-Cyber-Risk/wiki/Lecture%E2%80%9003)
 
 [Lecture-2](
 
