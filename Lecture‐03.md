@@ -4,15 +4,18 @@
 
 ### `Concept` 
 _Concept of measurement:_
-* The definition of measurement itself is widely misunderstood. If one understands what measurement actually means, things become way more measurable.
+>
+> The definition of measurement itself is widely misunderstood. If one understands what measurement actually means, things become way more measurable.
 
 ### `Object`
 _Object of Measurement:_ 
-* The thing being measured is not well defined. Sloppy and ambiguous. Language gets in the way of measurement
+>
+> The thing being measured is not well defined. Sloppy and ambiguous. Language gets in the way of measurement
 
 ### `Method`
 _Methods of measurement:_
-* Many procedures of empirical observation are not well known. If people were familiar with some of these basic methods, it would become apparent that many things thought to be immeasurable are not only measurable but may have already been measured.
+> 
+> Many procedures of empirical observation are not well known. If people were familiar with some of these basic methods, it would become apparent that many things thought to be immeasurable are not only measurable but may have already been measured.
 
 
 # What is Measurement?
