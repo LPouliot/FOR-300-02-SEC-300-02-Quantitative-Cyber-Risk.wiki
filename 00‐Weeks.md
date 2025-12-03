@@ -64,18 +64,21 @@ Readings
 > Measuring and Managing Information Risk - Chapter 4
 
 ***
-## Week 14: 
+## Week 14: Measurement and Analysis with FAIR
 
-[Lecture](https://github.com/LPouliot/FOR-300-02-SEC-300-02-Quantitative-Cyber-Risk/wiki/Lecture%E2%80%9003)
+In this module, students will get the chance to explore measurement and analysis using previously mentioned FAIR concepts with practical examples based on real-world threat activities. Students will also explore industry-standard objections to quantifying risk and be able to defend FAIR to those that may be skeptical of the idea. Students will also learn about estimation bias and how to avoid it in their industry-level analyses.
 
-[Lecture-2](https://github.com/LPouliot/FOR-300-02-SEC-300-02-Quantitative-Cyber-Risk/wiki/Lecture%E2%80%9003.1)
+[Lecture](
 
-[Nominal, Ordinal, Interval and Ratio Data](https://microbenotes.com/nominal-ordinal-interval-and-ratio-data/)
+[Lab](
 
-[Lab](https://github.com/LPouliot/FOR-300-02-SEC-300-02-Quantitative-Cyber-Risk/wiki/Lab%E2%80%9003)
+[Equivalent Bet Test](https://www.tonym-v.com/blog/2019/10/2/improve-your-estimations-with-the-equivalent-bet-test)
+
+[PERT-Based Monte Carlo Schedule Analysis](https://observablehq.com/@christophe-yamahata/pert-monte-carlo-schedule-analysis)
 
 Readings
 > 
-> Measuring and Managing Information Risk - Chapter 4
+> Measuring and Managing Information Risk - Chapter 5
+
 ***
 ## Week 15:
