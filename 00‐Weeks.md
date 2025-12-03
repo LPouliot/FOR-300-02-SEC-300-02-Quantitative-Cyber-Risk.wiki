@@ -70,7 +70,7 @@ In this module, students will get the chance to explore measurement and analysis
 
 [Lecture](https://github.com/LPouliot/FOR-300-02-SEC-300-02-Quantitative-Cyber-Risk/wiki/Lecture%E2%80%9004)
 
-[Lab](
+[Lab](https://github.com/LPouliot/FOR-300-02-SEC-300-02-Quantitative-Cyber-Risk/wiki/Lab%E2%80%9004)
 
 [Equivalent Bet Test](https://www.tonym-v.com/blog/2019/10/2/improve-your-estimations-with-the-equivalent-bet-test)
 
