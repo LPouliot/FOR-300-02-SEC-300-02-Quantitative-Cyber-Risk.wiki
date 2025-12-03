@@ -68,7 +68,7 @@ Readings
 
 In this module, students will get the chance to explore measurement and analysis using previously mentioned FAIR concepts with practical examples based on real-world threat activities. Students will also explore industry-standard objections to quantifying risk and be able to defend FAIR to those that may be skeptical of the idea. Students will also learn about estimation bias and how to avoid it in their industry-level analyses.
 
-[Lecture](
+[Lecture](https://github.com/LPouliot/FOR-300-02-SEC-300-02-Quantitative-Cyber-Risk/wiki/Lecture%E2%80%9004)
 
 [Lab](
 
@@ -81,4 +81,7 @@ Readings
 > Measuring and Managing Information Risk - Chapter 5
 
 ***
-## Week 15:
+## Week 15: Final Project
+
+[Final Project](
+
