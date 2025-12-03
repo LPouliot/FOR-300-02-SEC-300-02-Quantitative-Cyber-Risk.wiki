@@ -66,6 +66,16 @@ Readings
 ***
 ## Week 14: 
 
+[Lecture](https://github.com/LPouliot/FOR-300-02-SEC-300-02-Quantitative-Cyber-Risk/wiki/Lecture%E2%80%9003)
 
+[Lecture-2](https://github.com/LPouliot/FOR-300-02-SEC-300-02-Quantitative-Cyber-Risk/wiki/Lecture%E2%80%9003.1)
+
+[Nominal, Ordinal, Interval and Ratio Data](https://microbenotes.com/nominal-ordinal-interval-and-ratio-data/)
+
+[Lab](https://github.com/LPouliot/FOR-300-02-SEC-300-02-Quantitative-Cyber-Risk/wiki/Lab%E2%80%9003)
+
+Readings
+> 
+> Measuring and Managing Information Risk - Chapter 4
 ***
 ## Week 15:
